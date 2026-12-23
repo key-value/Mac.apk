@@ -329,7 +329,7 @@ public class Activity extends ContextThemeWrapper
      *  FragmentManager to CREATED. See macapkDispatchFragmentCreate. */
     protected void onCreate(Bundle savedInstanceState) { macapkDispatchFragmentCreate(); }
     protected void onStart()          {}
-    protected void onResume()         {}
+    protected void onResume() { com.macapk.loader.UiControl.start(); }
     protected void onPostResume()     {}
     protected void onPause()          {}
     /** AOSP's managed-cursor contract (startManagingCursor below) deactivates
